@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+echo "=====VANUSTA-BEGIN-vmx5dwsi7-ukuhws====="
+(
+  set -e
+  python -m pip install -q --disable-pip-version-check pytest
+  python -m pytest -q
+) 2>&1
+code=$?
+echo "=====VANUSTA-END-vmx5dwsi7-ukuhws exit=${code}====="
+exit "$code"
